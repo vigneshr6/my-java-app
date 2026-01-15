@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: my-java-app
+  security:
+    oauth2:
+      client:
+        registration:
+          fusionauth:
+            client-id: 1a47408d-6367-4d99-9789-0167dc8681bf
+            client-secret: jVnXs09dsxcq9J0w9bBESuGX7yYXboDn0uitvTdJe30
+            # ADD 'openid' HERE TO ACTIVATE OIDC
+            scope: openid, profile, email
+            authorization-grant-type: authorization_code
+            redirect-uri: "{baseUrl}/login/oauth2/code/fusionauth"
+        provider:
+          fusionauth:
+            # Note: This is your FusionAuth URL
+            issuer-uri: http://localhost:9011
